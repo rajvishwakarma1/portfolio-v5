@@ -95,7 +95,7 @@ a:hover {
 }
 
 .details section {
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .details ul {
